@@ -1,0 +1,259 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="prototipo7" Class="prototipo7DataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Table Name="dbo.Abreviatura" Member="Abreviatura">
+    <Type Name="Abreviatura">
+      <Column Name="codigo_abreviatura" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="abreviatura" Member="abreviatura1" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Association Name="Abreviatura_Congresista" Member="Congresista" ThisKey="codigo_abreviatura" OtherKey="codigo_abreviatura" Type="Congresista" />
+    </Type>
+  </Table>
+  <Table Name="dbo.AsignaciónCurso" Member="AsignaciónCurso">
+    <Type Name="AsignaciónCurso">
+      <Column Name="codigo_asignacion" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_detallepensum" Type="System.String" DbType="NVarChar(25) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_ciclo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="Ciclo_AsignaciónCurso" Member="Ciclo" ThisKey="codigo_ciclo" OtherKey="codigo_ciclo" Type="Ciclo" IsForeignKey="true" />
+      <Association Name="DetallePensúm_AsignaciónCurso" Member="DetallePensúm" ThisKey="codigo_detallepensum" OtherKey="codigo_detallepensum" Type="DetallePensúm" IsForeignKey="true" />
+      <Association Name="Persona_AsignaciónCurso" Member="Persona" ThisKey="codigo_persona" OtherKey="codigo_persona" Type="Persona" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Asistencia" Member="Asistencia">
+    <Type Name="Asistencia">
+      <Column Name="codigo_Asistencia" Type="System.String" DbType="NVarChar(25) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="estado_asistencia" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="fecha_asistencia" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="codigo_exposicioncarrera" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="ExposicionCarrera_Asistencia" Member="ExposicionCarrera" ThisKey="codigo_exposicioncarrera" OtherKey="codigo_exposicioncarrera" Type="ExposicionCarrera" IsForeignKey="true" />
+      <Association Name="Persona_Asistencia" Member="Persona" ThisKey="codigo_persona" OtherKey="codigo_persona" Type="Persona" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Carrera" Member="Carrera">
+    <Type Name="Carrera">
+      <Column Name="codigo_carrera" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="codigo_facultad" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="nombre_carrera" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="estado_carrera" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Carrera_ExposicionCarrera" Member="ExposicionCarrera" ThisKey="codigo_carrera" OtherKey="codigo_carrera" Type="ExposicionCarrera" />
+      <Association Name="Carrera_Pensúm" Member="Pensúm" ThisKey="codigo_carrera" OtherKey="codigo_carrera" Type="Pensúm" />
+      <Association Name="Carrera_Persona" Member="Persona" ThisKey="codigo_carrera" OtherKey="codigo_carrera" Type="Persona" />
+      <Association Name="Facultad_Carrera" Member="Facultad" ThisKey="codigo_facultad" OtherKey="codigo_facultad" Type="Facultad" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Ciclo" Member="Ciclo">
+    <Type Name="Ciclo">
+      <Column Name="codigo_ciclo" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ciclo" Member="ciclo1" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="estado_ciclko" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Ciclo_AsignaciónCurso" Member="AsignaciónCurso" ThisKey="codigo_ciclo" OtherKey="codigo_ciclo" Type="AsignaciónCurso" />
+      <Association Name="Ciclo_Congreso" Member="Congreso" ThisKey="codigo_ciclo" OtherKey="codigo_ciclo" Type="Congreso" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Congresista" Member="Congresista">
+    <Type Name="Congresista">
+      <Column Name="codigo_congresista" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="codigo_abreviatura" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="nombre_congresista" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="biografia_congresista" Type="System.String" DbType="NVarChar(1000) NOT NULL" CanBeNull="false" />
+      <Column Name="foto_congresista" Type="System.Data.Linq.Binary" DbType="Image" CanBeNull="true" UpdateCheck="Never" />
+      <Association Name="Congresista_Exposición" Member="Exposición" ThisKey="codigo_congresista" OtherKey="codigo_congresista" Type="Exposición" />
+      <Association Name="Abreviatura_Congresista" Member="Abreviatura" ThisKey="codigo_abreviatura" OtherKey="codigo_abreviatura" Type="Abreviatura" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Congreso" Member="Congreso">
+    <Type Name="Congreso">
+      <Column Name="codigo_congreso" Type="System.String" DbType="Char(10) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="codigo_tipocongreso" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="fecha_inicio" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="fecha_fin" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="detalle_fecha" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="descripcion_congreso" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="lugar_congreso" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="logotipo_congreso" Type="System.Data.Linq.Binary" DbType="Image" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="estado_congreso" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_ciclo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="Congreso_Exposición" Member="Exposición" ThisKey="codigo_congreso" OtherKey="codigo_congreso" Type="Exposición" />
+      <Association Name="Ciclo_Congreso" Member="Ciclo" ThisKey="codigo_ciclo" OtherKey="codigo_ciclo" Type="Ciclo" IsForeignKey="true" />
+      <Association Name="TipoCongreso_Congreso" Member="TipoCongreso" ThisKey="codigo_tipocongreso" OtherKey="codigo_tipocongreso" Type="TipoCongreso" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DetallePensúm" Member="DetallePensúm">
+    <Type Name="DetallePensúm">
+      <Column Name="codigo_detallepensum" Type="System.String" DbType="NVarChar(25) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="codigo_Pensum" Type="System.String" DbType="NVarChar(25) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_Curso" Type="System.String" DbType="Char(15) NOT NULL" CanBeNull="false" />
+      <Association Name="DetallePensúm_AsignaciónCurso" Member="AsignaciónCurso" ThisKey="codigo_detallepensum" OtherKey="codigo_detallepensum" Type="AsignaciónCurso" />
+      <Association Name="Pensúm_DetallePensúm" Member="Pensúm" ThisKey="codigo_Pensum" OtherKey="codigo_Pensum" Type="Pensúm" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Exposición" Member="Exposición">
+    <Type Name="Exposición">
+      <Column Name="codigo_exposicion" Type="System.String" DbType="NVarChar(25) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="codigo_congresista" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_congreso" Type="System.String" DbType="Char(10) NOT NULL" CanBeNull="false" />
+      <Column Name="nombre_exposicion" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="fecha_exposicion" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="sala_exposicion" Type="System.String" DbType="NVarChar(60) NOT NULL" CanBeNull="false" />
+      <Column Name="estado_exposicion" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Exposición_ExposicionCarrera" Member="ExposicionCarrera" ThisKey="codigo_exposicion" OtherKey="codigo_exposicion" Type="ExposicionCarrera" />
+      <Association Name="Congresista_Exposición" Member="Congresista" ThisKey="codigo_congresista" OtherKey="codigo_congresista" Type="Congresista" IsForeignKey="true" />
+      <Association Name="Congreso_Exposición" Member="Congreso" ThisKey="codigo_congreso" OtherKey="codigo_congreso" Type="Congreso" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ExposicionCarrera" Member="ExposicionCarrera">
+    <Type Name="ExposicionCarrera">
+      <Column Name="codigo_exposicioncarrera" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="codigo_exposicion" Type="System.String" DbType="NVarChar(25) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_carrera" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="ExposicionCarrera_Asistencia" Member="Asistencia" ThisKey="codigo_exposicioncarrera" OtherKey="codigo_exposicioncarrera" Type="Asistencia" />
+      <Association Name="Carrera_ExposicionCarrera" Member="Carrera" ThisKey="codigo_carrera" OtherKey="codigo_carrera" Type="Carrera" IsForeignKey="true" />
+      <Association Name="Exposición_ExposicionCarrera" Member="Exposición" ThisKey="codigo_exposicion" OtherKey="codigo_exposicion" Type="Exposición" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Facultad" Member="Facultad">
+    <Type Name="Facultad">
+      <Column Name="codigo_facultad" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="nombre_facultad" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Association Name="Facultad_Carrera" Member="Carrera" ThisKey="codigo_facultad" OtherKey="codigo_facultad" Type="Carrera" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Imagen" Member="Imagen">
+    <Type Name="Imagen">
+      <Column Name="codigo_imagen" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="imagen" Member="imagen1" Type="System.Data.Linq.Binary" DbType="Image NOT NULL" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="descripcion_imagen" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Jornada" Member="Jornada">
+    <Type Name="Jornada">
+      <Column Name="codigo_jornada" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="nombre_jornada" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="estado_jornada" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Jornada_Pensúm" Member="Pensúm" ThisKey="codigo_jornada" OtherKey="codigo_jornada" Type="Pensúm" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Pensúm" Member="Pensúm">
+    <Type Name="Pensúm">
+      <Column Name="codigo_Pensum" Type="System.String" DbType="NVarChar(25) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="codigo_semestre" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_carrera" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_jornada" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="estado_pensum" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Pensúm_DetallePensúm" Member="DetallePensúm" ThisKey="codigo_Pensum" OtherKey="codigo_Pensum" Type="DetallePensúm" />
+      <Association Name="Carrera_Pensúm" Member="Carrera" ThisKey="codigo_carrera" OtherKey="codigo_carrera" Type="Carrera" IsForeignKey="true" />
+      <Association Name="Jornada_Pensúm" Member="Jornada" ThisKey="codigo_jornada" OtherKey="codigo_jornada" Type="Jornada" IsForeignKey="true" />
+      <Association Name="Semestre_Pensúm" Member="Semestre" ThisKey="codigo_semestre" OtherKey="codigo_semestre" Type="Semestre" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Persona" Member="Persona">
+    <Type Name="Persona">
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="codigo_rol" Type="System.String" DbType="Char(10) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_ticket" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_carrera" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="carne_persona" Type="System.String" DbType="NVarChar(25)" CanBeNull="true" />
+      <Column Name="nombres_persona" Type="System.String" DbType="NVarChar(75) NOT NULL" CanBeNull="false" />
+      <Column Name="apellidos_persona" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="usuario_persona" Type="System.String" DbType="NVarChar(25) NOT NULL" CanBeNull="false" />
+      <Column Name="password_persona" Type="System.String" DbType="NVarChar(300) NOT NULL" CanBeNull="false" />
+      <Column Name="correo_persona" Type="System.String" DbType="NVarChar(75) NOT NULL" CanBeNull="false" />
+      <Column Name="estado_persona" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Persona_AsignaciónCurso" Member="AsignaciónCurso" ThisKey="codigo_persona" OtherKey="codigo_persona" Type="AsignaciónCurso" />
+      <Association Name="Persona_Asistencia" Member="Asistencia" ThisKey="codigo_persona" OtherKey="codigo_persona" Type="Asistencia" />
+      <Association Name="Carrera_Persona" Member="Carrera" ThisKey="codigo_carrera" OtherKey="codigo_carrera" Type="Carrera" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Semestre" Member="Semestre">
+    <Type Name="Semestre">
+      <Column Name="codigo_semestre" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="nombre_semestre" Type="System.String" DbType="NVarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="estado_semestre" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Semestre_Pensúm" Member="Pensúm" ThisKey="codigo_semestre" OtherKey="codigo_semestre" Type="Pensúm" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TipoCongreso" Member="TipoCongreso">
+    <Type Name="TipoCongreso">
+      <Column Name="codigo_tipocongreso" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="nombre_congreso" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Association Name="TipoCongreso_Congreso" Member="Congreso" ThisKey="codigo_tipocongreso" OtherKey="codigo_tipocongreso" Type="Congreso" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AlumnosPorCarrera" Member="vw_AlumnosPorCarrera">
+    <Type Name="vw_AlumnosPorCarrera">
+      <Column Name="codigo_carrera" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="nombre_carrera" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="total_alumnos" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AlumnosPorCurso_Asistencias" Member="vw_AlumnosPorCurso_Asistencias">
+    <Type Name="vw_AlumnosPorCurso_Asistencias">
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="carne_persona" Type="System.String" DbType="NVarChar(25)" CanBeNull="true" />
+      <Column Name="alumno" Type="System.String" DbType="NVarChar(126) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_Curso" Type="System.String" DbType="Char(15) NOT NULL" CanBeNull="false" />
+      <Column Name="total_asistencias" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AlumnosPorSemestreJornada" Member="vw_AlumnosPorSemestreJornada">
+    <Type Name="vw_AlumnosPorSemestreJornada">
+      <Column Name="nombre_semestre" Type="System.String" DbType="NVarChar(30) NOT NULL" CanBeNull="false" />
+      <Column Name="nombre_jornada" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="carne_persona" Type="System.String" DbType="NVarChar(25)" CanBeNull="true" />
+      <Column Name="alumno" Type="System.String" DbType="NVarChar(126) NOT NULL" CanBeNull="false" />
+      <Column Name="nombre_carrera" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AlumnosPresentesPorDia" Member="vw_AlumnosPresentesPorDia">
+    <Type Name="vw_AlumnosPresentesPorDia">
+      <Column Name="dia" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="carne_persona" Type="System.String" DbType="NVarChar(25)" CanBeNull="true" />
+      <Column Name="alumno" Type="System.String" DbType="NVarChar(126) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AlumnosSinAsistencias" Member="vw_AlumnosSinAsistencias">
+    <Type Name="vw_AlumnosSinAsistencias">
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="carne_persona" Type="System.String" DbType="NVarChar(25)" CanBeNull="true" />
+      <Column Name="alumno" Type="System.String" DbType="NVarChar(126) NOT NULL" CanBeNull="false" />
+      <Column Name="nombre_carrera" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AsistenciaProfesoresPorDia" Member="vw_AsistenciaProfesoresPorDia">
+    <Type Name="vw_AsistenciaProfesoresPorDia">
+      <Column Name="dia" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="profesor" Type="System.String" DbType="NVarChar(126) NOT NULL" CanBeNull="false" />
+      <Column Name="total_asistencias" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AsistenciasPorCongreso" Member="vw_AsistenciasPorCongreso">
+    <Type Name="vw_AsistenciasPorCongreso">
+      <Column Name="codigo_congreso" Type="System.String" DbType="Char(10) NOT NULL" CanBeNull="false" />
+      <Column Name="total_asistencias" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AsistenciasPorDia" Member="vw_AsistenciasPorDia">
+    <Type Name="vw_AsistenciasPorDia">
+      <Column Name="dia" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="total_asistencias" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_AsistenciasPorTipoCongresoAnio" Member="vw_AsistenciasPorTipoCongresoAnio">
+    <Type Name="vw_AsistenciasPorTipoCongresoAnio">
+      <Column Name="nombre_congreso" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="anio" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="total_asistencias" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.vw_CursosAsignadosPorAlumno" Member="vw_CursosAsignadosPorAlumno">
+    <Type Name="vw_CursosAsignadosPorAlumno">
+      <Column Name="codigo_persona" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="carne_persona" Type="System.String" DbType="NVarChar(25)" CanBeNull="true" />
+      <Column Name="alumno" Type="System.String" DbType="NVarChar(126) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_asignacion" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_ciclo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="codigo_Curso" Type="System.String" DbType="Char(15) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+</Database>

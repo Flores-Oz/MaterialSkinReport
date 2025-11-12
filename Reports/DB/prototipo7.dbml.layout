@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 24.875, 23.375" name="prototipo7">
+  <DataContextMoniker Name="/prototipo7DataContext" />
+  <nestedChildShapes>
+    <classShape Id="f8a2949c-bab8-42fc-9541-122044b7e5f1" absoluteBounds="1.5, 15.875, 2, 1.1939925130208326">
+      <DataClassMoniker Name="/prototipo7DataContext/Abreviatura" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4d07bbdd-5c40-41bc-84d7-9e0dae54ff40" absoluteBounds="1.5150000000000001, 16.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="cd2b5778-d7e7-42d0-8337-137f9b5ced14" absoluteBounds="11.75, 5.625, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/prototipo7DataContext/AsignaciónCurso" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9f75a30c-9f5c-460d-9f09-af664321b14e" absoluteBounds="11.765, 6.085, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7415f897-fc74-4553-91a0-718c85fd681f" absoluteBounds="9, 7, 2, 1.7708968098958335">
+      <DataClassMoniker Name="/prototipo7DataContext/Asistencia" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e7901ff0-e70c-4617-aab1-a19710224e8a" absoluteBounds="9.015, 7.46, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8b39bb61-0400-49e1-abe8-216e28bf6de2" absoluteBounds="3.5, 4.375, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/prototipo7DataContext/Carrera" />
+      <nestedChildShapes>
+        <elementListCompartment Id="00aefbab-e92e-4eb6-9fad-94b3998f9729" absoluteBounds="3.515, 4.835, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9a8a12d6-3dcf-4cd7-9061-83d5ce1e3735" absoluteBounds="9, 4.75, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/prototipo7DataContext/Ciclo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4278a1a5-1ad4-4d60-92ce-73c59e99bd1b" absoluteBounds="9.015, 5.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e079a9ec-f090-4e10-908c-fa85c6e7cc73" absoluteBounds="0.75, 10.625, 2, 1.7708968098958344">
+      <DataClassMoniker Name="/prototipo7DataContext/Congresista" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ab2b6cce-8a4e-4086-a7bd-b863efce6290" absoluteBounds="0.765, 11.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9962496e-657f-4f5f-b6b7-fdee6079c900" absoluteBounds="0.75, 18.125, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/prototipo7DataContext/Congreso" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b045ff1b-95ba-44cc-9600-32fa653510f4" absoluteBounds="0.765, 18.585, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c82899e5-e47b-4823-87c5-76c2414b06ce" absoluteBounds="9, 1.5, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/prototipo7DataContext/DetallePensúm" />
+      <nestedChildShapes>
+        <elementListCompartment Id="575eb30a-f36c-4e8b-bab3-893f4e335554" absoluteBounds="9.015, 1.96, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="af98c713-c15c-41eb-b635-602e53b9de55" absoluteBounds="3.5, 12.125, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/prototipo7DataContext/Exposición" />
+      <nestedChildShapes>
+        <elementListCompartment Id="455d4ab6-b93f-431d-b4f5-00f6147da249" absoluteBounds="3.515, 12.585, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="26a57359-0a0b-4b8f-9973-7533dc8bc1b1" absoluteBounds="6.25, 4.5, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/prototipo7DataContext/ExposicionCarrera" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a482614f-d258-49a0-a5d0-a445ce076fa3" absoluteBounds="6.265, 4.96, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c320b9e8-c5f0-43c4-b896-8ecefa0af93e" absoluteBounds="0.75, 4.625, 2, 1.1939925130208326">
+      <DataClassMoniker Name="/prototipo7DataContext/Facultad" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7d7f0574-21bb-4834-9277-883f327366c7" absoluteBounds="0.765, 5.085, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f9825349-049e-4912-a1c2-e5d3f03fcb9d" absoluteBounds="8.75, 9.75, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/prototipo7DataContext/Imagen" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4dcfcf2a-a706-47cb-8374-afb2fcf3c9ef" absoluteBounds="8.765, 10.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ccac16f4-ae7f-477a-abe3-833c6d62870c" absoluteBounds="3.5, 1.375, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/prototipo7DataContext/Jornada" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dd3a7e01-c502-4f7a-ab8e-ecc5d92cbfa7" absoluteBounds="3.515, 1.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="52fd3642-c4e8-4d2e-8968-a092fdadabcb" absoluteBounds="6.25, 1.375, 2, 1.7708968098958329">
+      <DataClassMoniker Name="/prototipo7DataContext/Pensúm" />
+      <nestedChildShapes>
+        <elementListCompartment Id="285939e2-540e-4757-8051-95a25979cc64" absoluteBounds="6.265, 1.835, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d0fc650a-6bda-4c7f-95d4-fb5f3d675eb9" absoluteBounds="6.25, 8.375, 2, 2.9247054036458309">
+      <DataClassMoniker Name="/prototipo7DataContext/Persona" />
+      <nestedChildShapes>
+        <elementListCompartment Id="26c8e65a-0602-4105-a283-444c6c6783b9" absoluteBounds="6.265, 8.835, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b7ff3ed0-4b28-45ef-bbdf-c90b40d8930d" absoluteBounds="3.5, 7.5, 2, 1.3862939453124996">
+      <DataClassMoniker Name="/prototipo7DataContext/Semestre" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dc3bb6f6-8d6b-4975-b0b6-ffd0a61a92c4" absoluteBounds="3.515, 7.96, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="673afe5f-6e98-40f4-b868-44dc6cfaa276" absoluteBounds="1.5, 21.875, 2, 1.1939925130208309">
+      <DataClassMoniker Name="/prototipo7DataContext/TipoCongreso" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2b3c54a9-7579-45be-8af0-348fe161cc4e" absoluteBounds="1.5150000000000001, 22.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(11 : 5.88064697265625); (11.75 : 5.88064697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Ciclo/Ciclo_AsignaciónCurso" />
+      <nodes>
+        <classShapeMoniker Id="9a8a12d6-3dcf-4cd7-9061-83d5ce1e3735" />
+        <classShapeMoniker Id="cd2b5778-d7e7-42d0-8337-137f9b5ced14" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.125 : 15.875); (2.125 : 12.3958968098958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Abreviatura/Abreviatura_Congresista" />
+      <nodes>
+        <classShapeMoniker Id="f8a2949c-bab8-42fc-9541-122044b7e5f1" />
+        <classShapeMoniker Id="e079a9ec-f090-4e10-908c-fa85c6e7cc73" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(9 : 5.44314697265625); (8.5 : 5.44314697265625); (8.5 : 17.75); (4.02083333333333 : 17.75 : JumpStart); (3.85416666666667 : 17.75 : JumpEnd); (1.75 : 17.75); (1.75 : 18.125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Ciclo/Ciclo_Congreso" />
+      <nodes>
+        <classShapeMoniker Id="9a8a12d6-3dcf-4cd7-9061-83d5ce1e3735" />
+        <classShapeMoniker Id="9962496e-657f-4f5f-b6b7-fdee6079c900" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11 : 2.19314697265625); (12.75 : 2.19314697265625); (12.75 : 5.625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/DetallePensúm/DetallePensúm_AsignaciónCurso" />
+      <nodes>
+        <classShapeMoniker Id="c82899e5-e47b-4823-87c5-76c2414b06ce" />
+        <classShapeMoniker Id="cd2b5778-d7e7-42d0-8337-137f9b5ced14" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 11.3749995); (4.5 : 11.3749995); (4.5 : 12.125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Congresista/Congresista_Exposición" />
+      <nodes>
+        <classShapeMoniker Id="e079a9ec-f090-4e10-908c-fa85c6e7cc73" />
+        <classShapeMoniker Id="af98c713-c15c-41eb-b635-602e53b9de55" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 18.7768484928385); (3.9375 : 18.7768484928385); (3.9375 : 14.2804996744792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Congreso/Congreso_Exposición" />
+      <nodes>
+        <classShapeMoniker Id="9962496e-657f-4f5f-b6b7-fdee6079c900" />
+        <classShapeMoniker Id="af98c713-c15c-41eb-b635-602e53b9de55" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 5.8862939453125); (8.44107443490112 : 6.07736838021362 : JumpStart); (8.55892556509888 : 6.19521951041138 : JumpEnd); (8.625 : 6.2612939453125); (8.625 : 7.88544840494792); (9 : 7.88544840494792)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/ExposicionCarrera/ExposicionCarrera_Asistencia" />
+      <nodes>
+        <classShapeMoniker Id="26a57359-0a0b-4b8f-9973-7533dc8bc1b1" />
+        <classShapeMoniker Id="7415f897-fc74-4553-91a0-718c85fd681f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 5.19314697265625); (5.85416666666667 : 5.19314697265625 : JumpStart); (6.02083333333333 : 5.19314697265625 : JumpEnd); (6.25 : 5.19314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Carrera/Carrera_ExposicionCarrera" />
+      <nodes>
+        <classShapeMoniker Id="8b39bb61-0400-49e1-abe8-216e28bf6de2" />
+        <classShapeMoniker Id="26a57359-0a0b-4b8f-9973-7533dc8bc1b1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 12.125); (5.875 : 11.75); (5.875 : 5.57097245898438); (6.25 : 5.57097245898438)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Exposición/Exposición_ExposicionCarrera" />
+      <nodes>
+        <classShapeMoniker Id="af98c713-c15c-41eb-b635-602e53b9de55" />
+        <classShapeMoniker Id="26a57359-0a0b-4b8f-9973-7533dc8bc1b1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 5.22199625651042); (3.5 : 5.22199625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Facultad/Facultad_Carrera" />
+      <nodes>
+        <classShapeMoniker Id="c320b9e8-c5f0-43c4-b896-8ecefa0af93e" />
+        <classShapeMoniker Id="8b39bb61-0400-49e1-abe8-216e28bf6de2" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 2.19314697265625); (9 : 2.19314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Pensúm/Pensúm_DetallePensúm" />
+      <nodes>
+        <classShapeMoniker Id="52fd3642-c4e8-4d2e-8968-a092fdadabcb" />
+        <classShapeMoniker Id="c82899e5-e47b-4823-87c5-76c2414b06ce" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 4.375); (5.875 : 4); (5.875 : 2.26044840494792); (6.25 : 2.26044840494792)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Carrera/Carrera_Pensúm" />
+      <nodes>
+        <classShapeMoniker Id="8b39bb61-0400-49e1-abe8-216e28bf6de2" />
+        <classShapeMoniker Id="52fd3642-c4e8-4d2e-8968-a092fdadabcb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 1.75522420247396); (6.25 : 1.75522420247396)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Jornada/Jornada_Pensúm" />
+      <nodes>
+        <classShapeMoniker Id="ccac16f4-ae7f-477a-abe3-833c6d62870c" />
+        <classShapeMoniker Id="52fd3642-c4e8-4d2e-8968-a092fdadabcb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 9.26044840494792); (8.41666666666667 : 9.26044840494792 : JumpStart); (8.58333333333333 : 9.26044840494792 : JumpEnd); (13.59375 : 9.26044840494792); (13.59375 : 7.20359537760417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Persona/Persona_AsignaciónCurso" />
+      <nodes>
+        <classShapeMoniker Id="d0fc650a-6bda-4c7f-95d4-fb5f3d675eb9" />
+        <classShapeMoniker Id="cd2b5778-d7e7-42d0-8337-137f9b5ced14" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 8.57294840494792); (8.41666666666667 : 8.57294840494792 : JumpStart); (8.58333333333333 : 8.57294840494792 : JumpEnd); (9 : 8.57294840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Persona/Persona_Asistencia" />
+      <nodes>
+        <classShapeMoniker Id="d0fc650a-6bda-4c7f-95d4-fb5f3d675eb9" />
+        <classShapeMoniker Id="7415f897-fc74-4553-91a0-718c85fd681f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 5.89166486663662); (5.81607443490112 : 6.20773930153774 : JumpStart); (5.99642556509888 : 6.3880904317355 : JumpEnd); (6.0625 : 6.45416486663662); (6.0625 : 9.83735270182292); (6.25 : 9.83735270182292)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Carrera/Carrera_Persona" />
+      <nodes>
+        <classShapeMoniker Id="8b39bb61-0400-49e1-abe8-216e28bf6de2" />
+        <classShapeMoniker Id="d0fc650a-6bda-4c7f-95d4-fb5f3d675eb9" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 7.5618490375601); (5.81607443490112 : 7.24577460265897 : JumpStart); (5.93392556509888 : 7.12792347246121 : JumpEnd); (5.9375 : 7.12434903756009); (5.9375 : 2.73442460742187); (6.25 : 2.73442460742187)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/Semestre/Semestre_Pensúm" />
+      <nodes>
+        <classShapeMoniker Id="b7ff3ed0-4b28-45ef-bbdf-c90b40d8930d" />
+        <classShapeMoniker Id="52fd3642-c4e8-4d2e-8968-a092fdadabcb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.125 : 21.875); (2.125 : 20.8574039713542)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/prototipo7DataContext/TipoCongreso/TipoCongreso_Congreso" />
+      <nodes>
+        <classShapeMoniker Id="673afe5f-6e98-40f4-b868-44dc6cfaa276" />
+        <classShapeMoniker Id="9962496e-657f-4f5f-b6b7-fdee6079c900" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="9df0fd89-574b-4b03-9d40-b5d46805f990" absoluteBounds="18.625, 10.875, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AlumnosPorCarrera" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3709627a-1578-48ef-8eb5-cc972950be1e" absoluteBounds="18.64, 11.335, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e9b3e7e9-65b1-4073-b246-b89c11ef7031" absoluteBounds="19.625, 1.875, 2, 1.7708968098958329">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AlumnosPorCurso_Asistencias" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fc973938-db44-43f0-affc-80be85be2cdf" absoluteBounds="19.64, 2.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="27cc32a2-b4d9-42f4-b6dd-d582cdfc3884" absoluteBounds="13.625, 13.875, 2, 1.9631982421874987">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AlumnosPorSemestreJornada" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8ef4c3d6-02c5-4683-a2ef-fa0d46b5d917" absoluteBounds="13.64, 14.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b8694d61-9677-4caf-a128-1dacce06b2a7" absoluteBounds="16.625, 13.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AlumnosPresentesPorDia" />
+      <nestedChildShapes>
+        <elementListCompartment Id="478a2309-a66d-4c38-a564-5ebc113db4cc" absoluteBounds="16.64, 14.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="360012fe-dbd7-4611-a522-de0bf067d5bc" absoluteBounds="19.625, 13.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AlumnosSinAsistencias" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c328071a-ffd7-4704-bac8-a352907cb8fb" absoluteBounds="19.64, 14.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="94d81b5b-9a28-4836-b920-823be1bef0a9" absoluteBounds="21.625, 4.875, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AsistenciaProfesoresPorDia" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5d0d79af-018b-429a-a5c8-bb0597a7c5a5" absoluteBounds="21.64, 5.335, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f2cd8645-22a9-4609-8196-07c8ebd145e6" absoluteBounds="21.625, 7.875, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AsistenciasPorCongreso" />
+      <nestedChildShapes>
+        <elementListCompartment Id="df43a396-3191-498a-a361-7fb9c68837a1" absoluteBounds="21.64, 8.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="171563a7-c1b8-4c03-8e50-2f1522ced70b" absoluteBounds="21.625, 9.875, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AsistenciasPorDia" />
+      <nestedChildShapes>
+        <elementListCompartment Id="68af4ec5-fbff-4949-9a71-67ea47f200cb" absoluteBounds="21.64, 10.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b2bc0071-1a37-4954-a586-54ae0ef1b87b" absoluteBounds="22.625, 1.875, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_AsistenciasPorTipoCongresoAnio" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5560f97c-70cf-4170-a93c-420eb5d7968e" absoluteBounds="22.64, 2.335, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c6fcbdd1-2903-493d-bd7c-b1fdf3da70a3" absoluteBounds="11.625, 16.875, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/prototipo7DataContext/vw_CursosAsignadosPorAlumno" />
+      <nestedChildShapes>
+        <elementListCompartment Id="815f7b38-b4f6-4de3-8eee-229d4cc5b5d7" absoluteBounds="11.64, 17.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|c:\\users\\king\\documents\\visual studio 2022\\reports\\reports\\reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|solutionrelative:reports\\reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|c:\\users\\king\\documents\\visual studio 2022\\reports\\reports\\reporte.helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|solutionrelative:reports\\reporte.helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|c:\\users\\king\\documents\\visual studio 2022\\reports\\reports\\reporte.loaders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|solutionrelative:reports\\reporte.loaders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|c:\\users\\king\\documents\\visual studio 2022\\reports\\reports\\reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|solutionrelative:reports\\reporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|c:\\users\\king\\documents\\visual studio 2022\\reports\\reports\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F84BC2EC-9FDD-444F-8A90-9C56163B0C10}|Reports\\Reports.csproj|solutionrelative:reports\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reporte.Helpers.cs",
+              "DocumentMoniker": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.Helpers.cs",
+              "RelativeDocumentMoniker": "Reports\\Reporte.Helpers.cs",
+              "ToolTip": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.Helpers.cs",
+              "RelativeToolTip": "Reports\\Reporte.Helpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:57:32.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reporte.Loaders.cs",
+              "DocumentMoniker": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.Loaders.cs",
+              "RelativeDocumentMoniker": "Reports\\Reporte.Loaders.cs",
+              "ToolTip": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.Loaders.cs",
+              "RelativeToolTip": "Reports\\Reporte.Loaders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:56:43.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Reporte.cs",
+              "DocumentMoniker": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.cs",
+              "RelativeDocumentMoniker": "Reports\\Reporte.cs",
+              "ToolTip": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.cs",
+              "RelativeToolTip": "Reports\\Reporte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T23:39:23.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Conexion.cs",
+              "RelativeDocumentMoniker": "Reports\\Conexion.cs",
+              "ToolTip": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Conexion.cs",
+              "RelativeToolTip": "Reports\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T23:35:11.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reporte.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.cs",
+              "RelativeDocumentMoniker": "Reports\\Reporte.cs",
+              "ToolTip": "C:\\Users\\King\\Documents\\Visual Studio 2022\\Reports\\Reports\\Reporte.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Reports\\Reporte.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T22:15:13.579Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
